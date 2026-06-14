@@ -20,8 +20,8 @@
 #define THIGH   TIM_CHANNEL_3
 #define SHANK   TIM_CHANNEL_4
 
-#define HEAD_YAW_TIM       htim2
-#define HEAD_PITCH_TIM     htim3
+#define HEAD_PITCH_TIM     htim2
+#define HEAD_YAW_TIM       htim3
 #define HEAD_ROLL_TIM      htim4
 #define HEAD_YAW_CH        TIM_CHANNEL_1
 #define HEAD_PITCH_CH      TIM_CHANNEL_1
